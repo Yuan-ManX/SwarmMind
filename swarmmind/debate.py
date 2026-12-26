@@ -1,8 +1,6 @@
 from dataclasses import dataclass, field
 from typing import List, Dict, Any, Optional
 from enum import Enum
-from agent import Agent, AgentRole, AgentMessage
-from memory import SwarmMemory, MemoryType, MemoryEntry
 
 
 class PositionSide(Enum):
