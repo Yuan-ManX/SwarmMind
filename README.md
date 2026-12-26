@@ -393,7 +393,7 @@ pip install -e .
 Run a simple swarm reasoning experiment:
 
 ```bash
-python run_swarm.py
+python -m examples.run_swarm
 ```
 
 

@@ -1,8 +1,8 @@
 from dataclasses import dataclass, field
 from typing import List, Dict, Any, Optional
 from enum import Enum
-from agent import Agent, AgentRole
-from debate import Position, PositionSide
+
+from swarmmind.agent import Agent, AgentRole
 
 
 class CognitivePerspective(Enum):

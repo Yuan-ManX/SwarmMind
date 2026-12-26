@@ -3,7 +3,7 @@ SwarmMind Quick Start Script
 Run a simple swarm reasoning experiment
 """
 
-from swarmmind import Swarm, SwarmConfig, AgentRole
+from swarmmind import AgentRole, SwarmConfig, SwarmEngine
 
 
 def main():
@@ -22,7 +22,7 @@ def main():
         ],
     )
 
-    swarm = Swarm(config=config)
+    swarm = SwarmEngine(config)
 
     task = "Design an efficient training strategy for a language model"
 

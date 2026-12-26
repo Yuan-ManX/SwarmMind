@@ -390,7 +390,7 @@ pip install -e .
 运行简单的群体推理实验：
 
 ```bash
-python run_swarm.py
+python -m examples.run_swarm
 ```
 
 

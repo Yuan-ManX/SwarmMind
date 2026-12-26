@@ -4,12 +4,18 @@ from enum import Enum
 import time
 import uuid
 
-from agent import Agent, AgentRole, AgentMessage, SwarmConfig
-from memory import SwarmMemory, MemoryType, MemoryEntry
-from debate import DebateEngine, Position, PositionSide
-from consensus import ConsensusEngine, ConsensusMethod, ConsensusResult
-from cognitive_game import CognitiveGameEngine, CognitiveMove, CognitivePerspective
-from handoff import HandoffManager, HandoffReason, HandoffContext, ContextVariable, SwarmRouter
+from swarmmind.agent import Agent, AgentMessage, AgentRole, SwarmConfig
+from swarmmind.cognitive_game import CognitiveGameEngine, CognitiveMove, CognitivePerspective
+from swarmmind.consensus import ConsensusEngine, ConsensusResult
+from swarmmind.debate import DebateEngine, Position, PositionSide
+from swarmmind.handoff import (
+    ContextVariable,
+    HandoffContext,
+    HandoffManager,
+    HandoffReason,
+    SwarmRouter,
+)
+from swarmmind.memory import MemoryEntry, MemoryType, SwarmMemory
 
 
 class SwarmPhase(Enum):

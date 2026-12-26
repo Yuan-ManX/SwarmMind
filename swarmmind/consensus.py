@@ -1,7 +1,6 @@
 from dataclasses import dataclass, field
 from typing import List, Dict, Any, Optional
 from enum import Enum
-from debate import Position, PositionSide
 
 
 class ConsensusMethod(Enum):
